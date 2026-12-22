@@ -14,10 +14,6 @@ Planning. There is no code yet. The deadline is 10 January 2027.
 
 MATLAB R2026b with Deep Learning Toolbox and Audio Toolbox.
 
-## Team 10
-
-Elif Türkmen, Enbiya Çabuk, Serdar Gürmen, Kağan Er
-
 ## AI use
 
 We use AI tools in this project. The conversations will be submitted with the report, as the course requires.
